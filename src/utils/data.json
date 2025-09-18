@@ -1,0 +1,60 @@
+{
+  "furnitureCategories": [
+    {
+      "name": "Decore",
+      "count": 9,
+      "image": "https://woodmart.xtemos.com/wp-content/uploads/2016/09/product-furniture-1.jpg.webp"
+    },
+    {
+      "name": "Jewelry",
+      "count": 12,
+      "image": "https://woodmart.xtemos.com/wp-content/uploads/2016/09/product-furniture-19-3.jpg"
+    },
+    {
+      "name": "Marketplace",
+      "count": 66,
+      "image": "https://woodmart.xtemos.com/wp-content/uploads/2016/09/product-furniture-3-2.jpg.webp"
+    },
+    {
+      "name": "Shoes",
+      "count": 17,
+      "image": "https://woodmart.xtemos.com/wp-content/uploads/2018/10/retail-product-6-opt-330x340.jpg"
+    },
+    {
+      "name": "Electronics",
+      "count": 19,
+      "image": "https://woodmart.xtemos.com/wp-content/uploads/2018/10/retail-product-5-opt-330x340.jpg"
+    },
+    {
+      "name": "Retail",
+      "count": 30,
+      "image": "https://woodmart.xtemos.com/wp-content/uploads/2018/10/retail-product-4-opt-330x340.jpg"
+    }
+  ],
+  "brands": [
+    {
+      "name": "Vitra",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuUPsoeXVidMKMFLTiiI4hOiA8DWNiFn7OUg&s"
+    },
+    {
+      "name": "Roshults",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/0/07/Roshn_Saudi_League_text_logo.png"
+    },
+    {
+      "name": "Packit",
+      "logo": "https://thepennywisemama.com/wp-content/uploads/2013/05/Screen-Shot-2013-05-22-at-3.21.12-PM.png"
+    },
+    {
+      "name": "Niche",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqpIDPPf5XeyhZH67thGFbcDwXnIfUTLfA6w&s"
+    },
+    {
+      "name": "Magisso",
+      "logo": "https://img.favpng.com/23/6/24/amazon-com-logo-vector-graphics-portable-network-graphics-clip-art-png-favpng-GiW73gHtU1vmHHMUMyvj5A0ta.jpg"
+    },
+    {
+      "name": "Louis Poulsen",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHLub-sxoGylzII_i3ez5mim4u6mAMRbotZg&s"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[
+  { "id": 1, "category": "Mobiles", "name": "iPhone 13 Pro Max", "price": 999.00, "originalPrice": 1099.00, "imageUrl": "https://woodmart.xtemos.com/wp-content/uploads/2017/11/product-jew-img-2-430x430.jpg", "onSale": true, "isNew": false },
+  { "id": 2, "category": "Laptops", "name": "MacBook Pro 14\"", "price": 1999.00, "imageUrl": "https://woodmart.xtemos.com/wp-content/uploads/2018/10/retail-product-2-opt-330x340.jpg", "onSale": false, "isNew": true },
+  { "id": 3, "category": "Watches", "name": "Apple Watch Series 8", "price": 399.00, "imageUrl": "https://woodmart.xtemos.com/wp-content/uploads/2016/08/product-accessories-8-430x491.jpg.webp", "onSale": false, "isNew": false },
+  { "id": 4, "category": "Accessories", "name": "AirPods Pro 2", "price": 249.00, "imageUrl": "https://woodmart.xtemos.com/wp-content/uploads/2018/10/side-product-cutdown-opt-700x700.jpg.webp", "onSale": true, "originalPrice": 279.00, "isNew": false },
+  { "id": 5, "category": "Tablets", "name": "iPad Pro 12.9\"", "price": 1099.00, "imageUrl": "https://woodmart.xtemos.com/wp-content/uploads/2018/10/retail-product-21-opt-330x340.jpg", "onSale": false, "isNew": true },
+  { "id": 6, "category": "Cameras", "name": "Sony A7 IV", "price": 2499.00, "imageUrl": "https://woodmart.xtemos.com/wp-content/uploads/2018/10/retail-product-18-opt-330x340.jpg", "onSale": false, "isNew": false },
+  { "id": 7, "category": "Audio", "name": "Sony WH-1000XM5", "price": 399.00, "imageUrl": "https://woodmart.xtemos.com/wp-content/uploads/2018/10/retail-product-25-opt-330x340.jpg", "onSale": true, "originalPrice": 449.00, "isNew": false },
+  { "id": 8, "category": "Gaming", "name": "PlayStation 5", "price": 499.00, "imageUrl": "https://woodmart.xtemos.com/wp-content/uploads/2018/10/retail-img-map-product-5-opt-330x340.jpg", "onSale": false, "isNew": true }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "tagline": "TIME FOR A NEW SPEAKER?",
+    "title": "Bring The Best Experience Home With A Speaker From Marshall.",
+    "ctaPrimary": "VIEW MORE",
+    "ctaSecondary": "TO SHOP",
+    "imageUrl": "https://images.unsplash.com/photo-1545454675-3531b543be5d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+  },
+  {
+    "id": 2,
+    "tagline": "FEEL THE SOUND",
+    "title": "Upgrade Your Setup With Studio Quality Headphones",
+    "ctaPrimary": "SHOP NOW",
+    "ctaSecondary": "DISCOVER",
+    "imageUrl": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+  },
+  {
+    "id": 3,
+    "tagline": "PREMIUM PERFORMANCE",
+    "title": "Bring Theater-Like Audio To Your Living Room",
+    "ctaPrimary": "LEARN MORE",
+    "ctaSecondary": "BROWSE",
+    "imageUrl": "https://images.unsplash.com/photo-1558379850-823f103f866a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+  }
+]
